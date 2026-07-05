@@ -1,0 +1,20 @@
+[
+  {
+    "id": "agridirect",
+    "name": "AgriDirect",
+    "industry": "AgTech",
+    "description": "AgriDirect is a direct-to-consumer B2B2C marketplace that connects local smallholder farmers with urban households and restaurants, cutting out traditional middlemen who capture up to 60% of agricultural value. Farmers upload their current crops and harvest schedules via a simple WhatsApp bot or lightweight mobile app. Our platform aggregates this supply data and uses a dynamic vehicle routing algorithm to orchestrate consolidated deliveries, optimizing fuel usage and reducing food transit times from days to under 12 hours. Urban consumers receive fresher produce at a 20% lower cost, while farmers increase their net margins by 30-40%. Additionally, the system tracks historical purchasing patterns to provide predictive crop demand forecasting, enabling farmers to make data-backed decisions on what to plant next, thus reducing harvest waste. By streamlining logistics and introducing price transparency, AgriDirect addresses food security, reduces carbon emissions, and ensures fair compensation for farmers."
+  },
+  {
+    "id": "privashield",
+    "name": "PrivaShield",
+    "industry": "Cybersecurity / Privacy",
+    "description": "PrivaShield is an AI-powered browser extension designed to protect internet users from predatory data collection and opaque terms of service agreements. Most internet users click 'Accept All Cookies' or 'Agree to Terms' without reading them, unknowingly yielding their personal, behavioral, and location data to third-party brokers. PrivaShield acts as an automated privacy advocate. It scans visited websites in real-time, extracts privacy policies, and highlights critical risks—such as data selling, arbitration clauses, and automatic renewals—using color-coded alerts (red, yellow, green) and plain English summaries. The extension's local AI model runs on-device, processing document semantics without sending user browsing history to external servers. It also integrates an automated opt-out engine that submits legally binding 'Do Not Sell' requests on behalf of users. By translating dense legalese into actionable insights and automating privacy preferences, PrivaShield empowers consumers to regain control of their digital footprints without disrupting their daily browsing workflows."
+  },
+  {
+    "id": "senifit",
+    "name": "SeniFit",
+    "industry": "Digital Health / Geriatric Care",
+    "description": "SeniFit is a subscription-based mobile application that provides personalized, offline-first physical therapy and rehabilitation exercise programs tailored specifically for senior citizens. Unlike existing fitness apps that cater to younger demographics, SeniFit focuses on mobility, balance, and fall prevention for users aged 65 and older. The application features voice-guided, slow-paced routines designed by certified geriatric therapists. Using on-device front-facing camera sensors and lightweight computer vision, SeniFit analyzes the user's posture and movement, providing gentle real-time audio corrections (e.g., 'please straighten your back' or 'slow down your pace') to prevent injury. To accommodate seniors with poor internet connectivity, all videos, exercise models, and sensor processing run offline. The app also features a simplified, high-contrast, large-font user interface optimized for varying eyesight levels. A weekly progress report can be securely shared with family members or primary care physicians. SeniFit aims to make rehabilitation accessible, affordable, and safe from home."
+  }
+]
